@@ -1,0 +1,25 @@
+# 编译产物
+build/
+cmake-build-*/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 数据集、日志、录制包
+data/
+logs/
+*.bag
+
+# 密钥与敏感配置
+*.key
+*.pem
+.env
+secrets/
+config_local.ini
